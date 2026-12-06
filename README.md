@@ -14,5 +14,5 @@ curl --request GET \
 Exemplo de curl:   
 ```
 curl --request GET \
-  --url 'http://localhost:8080?cep=31565370'
+  --url 'https://go-expert-lab-deploy-cloud-run-romkhuc6tq-uc.a.run.app/?cep=29902555'
 ```
